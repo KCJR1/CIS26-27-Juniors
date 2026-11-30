@@ -1,4 +1,26 @@
 Raspberry pi 5 16gb - $385.00
 - https://www.pishop.us/product/raspberry-pi-5-16gb/?src=raspberrypi
 - A small mini computer for small projects.
--
+- A raspberry pi 5 16gb with a total of $385.00 is a great mini computer to fit in small places. It uses arm as the main architecture. While it itself is great, it can contain many addons like buttons, motters, and real time clocks.
+Features
+    -small sizes
+    -GPIO pins
+    -Connectivity or ports like HDMI
+
+Flipper Zero - $169.00
+- https://flipper.net/products/flipper-zero
+- A small handheld multi-tool for electronics and digital projects.
+- A Flipper Zero with a total of $169.00 is a great portable device for interacting with different electronic systems. It supports RFID, NFC, infrared, and radio signals. It also has a small screen and buttons to control its features.
+Features 
+    -small size 
+    -RFID and NFC support 
+    -Infrared connectivity
+
+Flipper One - $399.00
+https://www.kickstarter.com/projects/flipper-devices/flipper-one/faqs
+A Linux-based computer for network and computing projects.
+A Flipper One is a computer designed to work with IP-connected or manual systems. It uses Linux as its operating system. It supports Wi-Fi, Ethernet, and optional 5G through an added modem.
+Features 
+    -Linux operating system 
+    -Wi-Fi connectivity
+    -Ethernet ports

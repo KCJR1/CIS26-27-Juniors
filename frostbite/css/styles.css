@@ -1,0 +1,107 @@
+/* ==========================================================
+   Frostbite Cocoa Bar - styles.css (STARTER)
+   Guided walkthrough for zyBooks 4.7 (box model) and 4.8.
+   Each section is labeled with the walkthrough step that adds it.
+   ========================================================== */
+
+
+/* ----------------------------------------------------------
+   STEP 1: COLORS AND TEXT (given in the starter, review of 4.8)
+   ---------------------------------------------------------- */
+:root {
+  --color-dark: #1d2b3a;      /* night sky */
+  --color-cocoa: #6d4c41;     /* hot chocolate */
+  --color-cream: #fdf6ec;     /* steamed milk */
+  --color-red: #b3262f;       /* candy cane */
+  --color-gold: #e9b44c;      /* warm light */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--color-dark);
+  background-color: var(--color-dark);
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+}
+
+h2 {
+  color: var(--color-cocoa);
+  font-variant: small-caps;
+  font-size: 2rem;
+}
+
+
+/* ----------------------------------------------------------
+   STEP 2: HEADER AND NAV SPACING
+   (We will write this together.)
+   ---------------------------------------------------------- */
+body {
+  margin: 0;
+}
+.site-header {
+   padding: 40px 20px 30px; /* 3 values: top, sides, bottom */
+   text-align: center;
+   border-bottom: 6px double var(--color-gold);
+   color: var(--color-cream);
+}
+.site-header h1 {
+   font-size: 3rem;
+   margin: 0; /* remove browser's default margin */
+}
+.tagline {
+   margin-top: 10px 0 0;
+   color: var(--color-gold);
+   font-size: .8rem;
+}
+.site-nav {
+   padding: 15px;
+   text-align: center;
+   background-color: var(--color-cocoa);
+}
+.site-nav a {
+   display: inline-block; /* inline links can now take padding and a width */
+   width: 110px;
+   padding: 8px 0;
+   margin: 0 5px;
+   border: 2px solid var(--color-cream);
+   color: var(--color-cream);
+   text-decoration: none;
+   font-weight: bold;
+}
+.site-nav a:hover{
+   background-color: var(--color-cream);
+   color: var(--color-cocoa);
+}
+/* ----------------------------------------------------------
+   STEP 3: CENTER THE PAGE
+   (We will write this together.)
+   ---------------------------------------------------------- */
+.page {
+   background-color: var(--color-cream);
+   max-width: 800px;  /* the main section will never be wider than 800px */
+   padding: 40px 40px;
+   margin: 30px auto;  /* 30px top/bottom, auto left/right (centers) */
+}
+
+/* ----------------------------------------------------------
+   STEP 4: MENU ITEM BOXES
+   (We will write this together.)
+   ---------------------------------------------------------- */
+
+
+/* ----------------------------------------------------------
+   STEP 5: SPECIALS TABLE AND VISIT CALLOUTS
+   (We will write this together.)
+   ---------------------------------------------------------- */
+
+
+/* ----------------------------------------------------------
+   STEP 6: PHASE 2 PREVIEW - BOX-SIZING
+   (We will write this together.)
+   ---------------------------------------------------------- */
+
+
