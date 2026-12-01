@@ -88,20 +88,84 @@ body {
 }
 
 /* ----------------------------------------------------------
-   STEP 4: MENU ITEM BOXES
+   STEP 4: MENU ITEM BOXES - CSS cards
    (We will write this together.)
    ---------------------------------------------------------- */
-
-
+.menu-item {
+   /* tall enought to hold the floated photo */
+   min-height: 120px;
+   padding: 15px;
+   margin-bottom: 20px;
+   border: 2px solid var(--color-cocoa);
+   background-color: white;
+}
+.menu-photo {
+   float: left;
+   width: 120px;
+   height: 120px;
+   margin-right: 20px;
+}
+.menu-item h3 {
+   margin: 0 0 5px;
+   color: var(--color-red);
+}
+.price {
+   margin: 0;
+   font-weight: bold;
+   color: var(--color-cocoa);
+}
+.badge {
+   display: inline-block; /* a span ignores width untill you add this */
+   width: 90px;
+   padding: 2px 0;
+   margin-left 8px;
+   font-family: arial, sans-serif;
+   font-size: 0.75rem;
+   text-align: center;
+   color: white;
+   background-color: var(--color-red)
+}
 /* ----------------------------------------------------------
    STEP 5: SPECIALS TABLE AND VISIT CALLOUTS
    (We will write this together.)
    ---------------------------------------------------------- */
+table {
+   width: 100%;
+}
+th, td {
+   padding: 10px;
+   text-align: left;
+   border-bottom: 1px solid var(--color-cocoa);
+}
+th {
+   color: var(--color-cream);
+   background-color: var(--color-cocoa);
+}
+.callout {
+   padding: 10px 15px;
+   border-left: 8px solid var(--color-gold);
+   background-color: white;
+}
+.coupon {
+   width: 60%;
+   margin: 20px auto;
+   padding: 20px;
+   border: 3px dashed var(--color-red);
+   text-align: center;
+   font-weight: bold;
 
-
+}
+.site-footer {
+   padding: 20px;
+   text-align: center;
+   color: var(--color-cream);
+}
 /* ----------------------------------------------------------
    STEP 6: PHASE 2 PREVIEW - BOX-SIZING
    (We will write this together.)
    ---------------------------------------------------------- */
+* {
+   box-sizing: border-box;
 
+}
 

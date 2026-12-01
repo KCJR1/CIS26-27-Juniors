@@ -1,0 +1,29 @@
+/* Box Model reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.hero {
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 3rem 1.5rem;
+    text-align: center;
+    color:beige;
+    background-color:black;
+    background-image: 
+        linear-gradient(rgba(150, 0, 0, 0.35), rgba(0, 80, 0, 0.55)),
+        url('../img/header.jpg');
+    background-size: cover;
+    background-position: center;
+}
