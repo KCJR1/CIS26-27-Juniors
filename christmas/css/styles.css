@@ -1,8 +1,13 @@
 /* Box Model reset */
+:root {
+    --red: #BF2315;
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+}
 }
 
 img {
@@ -26,4 +31,13 @@ img {
         url('../img/header.jpg');
     background-size: cover;
     background-position: center;
+}
+.navSection{
+    display:flex;
+    flex-direction:row;
+    justify-content: end;
+    background-color:var(--red);
+    gap: 1rem;
+    list-style:none;
+    text-decoration:none;
 }
