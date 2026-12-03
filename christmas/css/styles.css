@@ -1,7 +1,7 @@
 /* Box Model reset */
 :root {
-    --red: #BF2315;
-
+    --red: rgba(177, 39, 21, 0.719);
+}
 * {
     margin: 0;
     padding: 0;
@@ -27,17 +27,54 @@ img {
     color:beige;
     background-color:black;
     background-image: 
-        linear-gradient(rgba(150, 0, 0, 0.35), rgba(0, 80, 0, 0.55)),
+        linear-gradient(rgba(150, 0, 0, 0.35)),
         url('../img/header.jpg');
     background-size: cover;
     background-position: center;
+    font-family: bebas neue, sans-serif;
+}
+
+/* This was learned from w3schools in the trycss_navbar_vertical_responsive lesson */
+/* For cool gradient colors DON'T use background colors use background */
+.navLinks{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: auto; /* Enable scrolling if the sidenav has too much content not needed but just in case */
+}
+.navSection a {
+    display: flex;
+    color: beige;
+    padding: 1rem 1.5rem;
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+.navSection a:hover {
+    color: lightgreen;
+}
+.navSection a:focus {
+    color: orange;
 }
 .navSection{
-    display:flex;
-    flex-direction:row;
-    justify-content: end;
-    background-color:var(--red);
-    gap: 1rem;
-    list-style:none;
-    text-decoration:none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+.logo {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    margin: 0;
+    padding: 1rem 1.5rem;
+}
+.logo img {
+    width: 3rem;
+    height: auto;
 }
