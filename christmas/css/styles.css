@@ -1,10 +1,13 @@
 /* Box Model reset */
 /*Main font used is bebas neue, sans-serif*/
-/* Allways use something like rem not px, px is not responsive */
+/* ALLWAYS use something like rem not px, px is not responsive */
 :root {
     --red: rgba(177, 39, 21, 0.719);
 }
 
+body {
+    background:black;
+}
 * {
     margin: 0;
     padding: 0;
@@ -90,6 +93,7 @@ img {
 /*This can make the nav go all the way down too 209rem width which is cool*/
 /* It works on my phone, tablet, ect */
 /* https://www.w3schools.com/css/css_rwd_mediaqueries.asp */
+/* https://web.dev/learn/design/media-queries/ */
 @media (max-width: 600px) {
     .navSection a {
         font-size: 1rem;
