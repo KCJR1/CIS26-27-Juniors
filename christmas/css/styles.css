@@ -1,13 +1,13 @@
 /* Box Model reset */
+/*Main font used is bebas neue, sans-serif*/
 :root {
     --red: rgba(177, 39, 21, 0.719);
 }
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
-}
 }
 
 img {
@@ -45,6 +45,7 @@ img {
     padding: 0;
     overflow: auto; /* Enable scrolling if the sidenav has too much content not needed but just in case */
 }
+
 .navSection a {
     display: flex;
     color: beige;
@@ -52,9 +53,12 @@ img {
     text-decoration: none;
     font-size: 1.5rem;
 }
+
 .navSection a:hover {
     color: lightgreen;
 }
+
+/*pressing tab on the keyboard will also make it orange to select things*/
 .navSection a:focus {
     color: orange;
 }
@@ -67,6 +71,7 @@ img {
     left: 0;
     width: 100%;
 }
+
 .logo {
     display: flex;
     justify-content: flex-end;
@@ -74,7 +79,25 @@ img {
     margin: 0;
     padding: 1rem 1.5rem;
 }
+
 .logo img {
     width: 3rem;
     height: auto;
+}
+
+/* Media(max-width:x) is when a device is below that width it then overlays the css after the css before */
+/*This can make the nav go all the way down too 209rem width which is cool*/
+@media (max-width: 600px) {
+    .navSection a {
+        font-size: 1rem;
+        padding: 0.75rem 0.3rem;
+    }
+
+    .logo img {
+        width: 1.5rem;
+    }
+
+    .logo {
+        padding: 0.5rem;
+    }
 }
