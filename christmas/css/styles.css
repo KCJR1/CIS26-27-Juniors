@@ -1,5 +1,6 @@
 /* Box Model reset */
 /*Main font used is bebas neue, sans-serif*/
+/* Allways use something like rem not px, px is not responsive */
 :root {
     --red: rgba(177, 39, 21, 0.719);
 }
@@ -87,6 +88,8 @@ img {
 
 /* Media(max-width:x) is when a device is below that width it then overlays the css after the css before */
 /*This can make the nav go all the way down too 209rem width which is cool*/
+/* It works on my phone, tablet, ect */
+/* https://www.w3schools.com/css/css_rwd_mediaqueries.asp */
 @media (max-width: 600px) {
     .navSection a {
         font-size: 1rem;
