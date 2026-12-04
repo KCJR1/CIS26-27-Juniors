@@ -1,0 +1,29 @@
+body {
+    display:grid;
+    grid-template-columns: 150px auto 150px;
+    grid-template-rows: 60px 180px 40px;
+    grid-template-areas: 
+        "head head head"
+        "nav article aside"
+        "foot foot foot";
+}
+header{
+    background-color: cornflowerblue;
+    grid-area: head;
+}
+nav {
+    background-color: khaki;
+    grid-area: nav;
+}
+article{
+    background-color:darkseagreen;
+    grid-area: article;
+}
+aside{
+    background-color: goldenrod;
+    grid-area: aside;
+}
+footer{
+    background-color: lemonchiffon;
+    grid-area: foot;
+}

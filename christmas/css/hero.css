@@ -27,3 +27,17 @@ img {
     background-size: cover;
     background-position: center;
 }
+
+#grid-container {
+    display: grid;
+    grid-template-columns:auto auto auto;
+    gap: 5px 25px;
+    grid-template-rows: auto;
+    justify-content: start;
+}
+#grid-container > div {
+    text-align: center;
+    background-color:lightgreen;
+    border: 3px solid green;
+    padding: 20px;
+}
