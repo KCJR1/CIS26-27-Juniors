@@ -1,27 +1,27 @@
 Raspberry pi 5 16gb - $385.00
-- https://www.pishop.us/product/raspberry-pi-5-16gb/?src=raspberrypi
-- A small mini computer for small projects.
-- A raspberry pi 5 16gb with a total of $385.00 is a great mini computer to fit in small places. It uses arm as the main architecture. While it itself is great, it can contain many addons like buttons, motters, and real time clocks.
+https://www.pishop.us/product/raspberry-pi-5-16gb/?src=raspberrypi
+A small mini computer for small projects.
+A raspberry pi 5 16gb with a total of $385.00 is a great mini computer to fit in small places. It uses arm as the main architecture. While it itself is great, it can contain many addons like buttons, motters, and real time clocks.
 Features
     -small sizes
     -GPIO pins
     -Connectivity or ports like HDMI
 
 Flipper Zero - $169.00
-- https://flipper.net/products/flipper-zero
-- A small handheld multi-tool for electronics and digital projects.
-- A Flipper Zero with a total of $169.00 is a great portable device for interacting with different electronic systems. It supports RFID, NFC, infrared, and radio signals. It also has a small screen and buttons to control its features.
-Features 
-    -small size 
-    -RFID and NFC support 
+https://flipper.net/products/flipper-zero
+A small handheld multi-tool for electronics and digital projects.
+A Flipper Zero with a total of $169.00 is a great portable device for interacting with different electronic systems. It supports RFID, NFC, infrared, and radio signals. It also has a small screen and buttons to control its features.
+Features
+    -small size
+    -RFID and NFC support
     -Infrared connectivity
 
 Flipper One - $399.00
 https://www.kickstarter.com/projects/flipper-devices/flipper-one/faqs
 A Linux-based computer for network and computing projects.
 A Flipper One is a computer designed to work with IP-connected or manual systems. It uses Linux as its operating system. It supports Wi-Fi, Ethernet, and optional 5G through an added modem.
-Features 
-    -Linux operating system 
+Features
+    -Linux operating system
     -Wi-Fi connectivity
     -Ethernet ports
 
@@ -46,3 +46,52 @@ Features
     -Wireless camera remote
     -Adjustable aluminum tripod
     -Carrying bag
+
+Rheas - $200.00
+https://www.softbillsforsale.com/ratites/rhea.asp
+A large flightless bird from South America.
+A Rhea with a total of $200.00 is a great bird for people interested in raising large flightless birds. It belongs to the ratite family, which also includes emus and ostriches. Rheas can grow to about 4 feet tall and weigh around 50 pounds. They are omnivores and eat plants, insects, and small animals.
+Features
+    -Flightless bird
+    -About 4 feet tall
+    -Around 50 pounds
+    -Omnivorous diet
+    -Large wings for balance
+
+Magic: The Gathering Bulk Cards - $800.00
+A large collection of Magic: The Gathering cards for a bulk card business.
+100,000 Magic: The Gathering cards at $8.00 per 1,000 cards with a total cost of $800.00 is a great opportunity to build a bulk card business. By buying cards in large quantities at a low price, you can sort, organize, and resell them for a profit. This provides a large inventory to sell to collectors and other Magic: The Gathering players.
+Features
+    -100,000 total cards
+    $8.00 purchase cost per 1,000 cards
+    -$800.00 total purchase cost
+    -Large resale inventory
+    -Potential for business profit
+    -Suitable for bulk card reselling
+
+GED - $0.00
+ged.com
+An high school equivalency test for people who want to earn a high school diploma equivalent.
+The GED with a total cost that varies by state is a great opportunity for people who want to continue their education or improve their job opportunities. It covers four main subjects: Math, Science, Social Studies, and Reasoning Through Language Arts. You can create a free account at GED.com to access study materials, practice questions, and test scheduling.
+Features
+    -Four test subjects
+    -Math and science testing
+    -Social studies testing
+    -Reasoning through language arts
+    -Study materials and practice questions
+    -Official high school equivalency credential
+
+ChessUp 2 Smart Chess Board - $379.99
+https://playchessup.com/?srsltid=AY6E962NCny65TZjwwkz6I3O_G_WSPdO3BkAZXLbtnOouPXwdSsJI9Ei
+A smart electronic chess board for playing chess, learning strategies, and competing online.
+A ChessUp 2 Smart Chess Board with a total price of $379.99 is a great chess board for people who want to improve their chess skills and play against people around the world. It connects with Chess.com and Lichess, allowing players to compete online directly through the board. It also uses artificial intelligence to provide move suggestions, analyze positions, and help players learn from their mistakes.
+Features
+    -Built-in Wi-Fi connectivity
+    -Chess.com and Lichess integration
+    -AI move assistance
+    -Interactive chess lessons
+    -Built-in color touchscreen
+    -Light-up move indicators
+    -Interactive AI opponents
+    -Rechargeable battery
+    -Automatic chess piece recognition

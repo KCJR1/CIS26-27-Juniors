@@ -1,0 +1,77 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.card-grid {
+    display: grid;
+    width: 80%;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color:lightskyblue;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.45);
+}
+
+.card img{
+    width:100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover; /* Every photo fills the same box */
+
+}
+
+.card-body{
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 1.25rem, 1.5rem, 1.5rem;
+    border-top: 6px solid darkblue;
+}
+
+.card h3{
+    font-size: 2rem;
+    color: gold;
+
+}
+
+.price{
+    font-weight:bold;
+    font-size: 1.25rem;
+    color: maroon;
+}
+.description{
+    color: darkblue;
+}
+
+.button{
+    display:inline-block;
+    align-self:flex-start;
+    margin-top:auto;
+    padding:0.65rem 1.5rem;
+    border-radius: 999px;
+    background-color: gold;
+    color: darkblue;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.8s;
+}
+
+.button:hover{
+    background-color: darkblue;
+    color:aliceblue;
+}
