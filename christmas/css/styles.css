@@ -1,4 +1,10 @@
 /* Box Model reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 /*Main font used is bebas neue, sans-serif*/
 /* ALLWAYS use something like rem not px, px is not responsive */
 :root {
@@ -6,12 +12,7 @@
 }
 
 body {
-    background:black;
-}
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    background: black;
 }
 
 img {
@@ -28,29 +29,41 @@ img {
     gap: 0.5rem;
     padding: 3rem 1.5rem;
     text-align: center;
-    color:beige;
-    background-color:black;
-    background-image: 
+    color: beige;
+    background-color: black;
+    background-image:
         linear-gradient(rgba(150, 0, 0, 0.35)),
         url('../img/header.jpg');
     background-size: cover;
     background-position: center;
-    font-family: bebas neue, sans-serif;
+    font-family: "Caveat Brush", cursive;
+    font-weight: 400;
+    font-style: normal;
 }
 
 /* This was learned from w3schools in the trycss_navbar_vertical_responsive lesson */
 /* For cool gradient colors DON'T use background colors use background */
-.navLinks{
+.navSection {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.navLinks {
     display: flex;
     flex-direction: row;
     justify-content: flex-end;
     list-style-type: none;
-    margin: 0;
-    padding: 0;
     overflow: auto; /* Enable scrolling if the sidenav has too much content not needed but just in case */
 }
 
 .navSection a {
+    z-index: 10;
     display: flex;
     color: beige;
     padding: 1rem 1.5rem;
@@ -66,27 +79,101 @@ img {
 .navSection a:focus {
     color: orange;
 }
-.navSection{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-}
 
 .logo {
     display: flex;
     justify-content: flex-end;
     list-style: none;
-    margin: 0;
     padding: 1rem 1.5rem;
 }
 
 .logo img {
     width: 3rem;
     height: auto;
+}
+
+div {
+    color: beige;
+}
+
+p {
+    font-family: "nunito", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: beige;
+}
+
+.card-grid {
+    display: grid;
+    width: 80%;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+    max-width: 2250px;
+    margin: 0 auto;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: linear-gradient(rgba(150, 0, 0, 0.35)),
+        url('../img/header.jpg');;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    z-index: 1;
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.45);
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover; /* Every photo fills the same box */
+}
+
+.card-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.card h3 {
+    font-size: 2rem;
+    color: rgb(8, 0, 255);
+}
+
+.price {
+    font-weight: bold;
+    font-size: 1.25rem;
+    color: maroon;
+}
+
+.description {
+    color: rgb(66, 193, 7);
+}
+
+.button {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 0.65rem 1.5rem;
+    border-radius: 999px;
+    background-color: gold;
+    color: darkblue;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.8s;
+}
+
+.button:hover {
+    background-color: darkblue;
+    color: aliceblue;
 }
 
 /* Media(max-width:x) is when a device is below that width it then overlays the css after the css before */
@@ -107,7 +194,4 @@ img {
     .logo {
         padding: 0.5rem;
     }
-}
-div{
-    color:beige
 }

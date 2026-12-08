@@ -1,7 +1,7 @@
 Raspberry pi 5 16gb - $385.00
 https://www.pishop.us/product/raspberry-pi-5-16gb/?src=raspberrypi
 A small mini computer for small projects.
-A raspberry pi 5 16gb with a total of $385.00 is a great mini computer to fit in small places. It uses arm as the main architecture. While it itself is great, it can contain many addons like buttons, motters, and real time clocks.
+A raspberry pi 5 16gb with a total of $385.00 is a great mini computer to fit in small places. It uses arm as the main architecture. While it itself is great, it can contain many addons like buttons, and real time clocks.
 Features
     -small sizes
     -GPIO pins
