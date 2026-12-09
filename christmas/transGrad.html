@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transparent Gradients</title>
+    <style>
+        body{
+            margin:0;
+            font-family: system-ui, sans-serif;
+            background: white;
+        }
+        .site-nav{
+            position: fixed;
+            top:0;
+            left:0;
+            right:0;
+            z-index: 10;
+            display: flex;
+            gap: 1.5rem;
+            padding: 1.25rem 2rem 3rem;
+            background:linear-gradient(
+                to bottom,
+                rgb(15 23 42 / 0.95) 0%, rgb(15 23 42 / 0.6) 50%, rgb(15 23 42 / 0) 100%
+            );
+        }
+        .hero {
+            height: 80vh;
+            background: url(img/header.jpg) center / cover no-repeat;
+            mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+        }
+        .hero2 {
+            height: 80vh;
+            background: url(img/header.jpg) center / cover no-repeat;
+            mask-image: linear-gradient(to bottom,transparent 100% black 60%, transparent 100%);
+        }
+        .content{
+            padding: 2rem;
+        }
+        .site-nav a {
+            color:white;
+            text-decoration:none;
+        }
+    </style>
+</head>
+<body>
+    <nav class="site-nav">
+        <a href="#">Home</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </nav>
+    <header class="hero">
+        <h1>Welcome</h1>
+    </header>
+    <section class="content">
+        <h2>About</h2>
+        <p>This is my regular page content.</p>
+    </section>
+        <header class="hero2">
+        <h1>Welcome</h1>
+    </header>
+</body>
+</html>

@@ -1,18 +1,43 @@
+/* =========================================
+Christmas 2026 Wishlist - styles.css
+Name: Kaleb Cantwell
+==========================================*/
+
 /* Box Model reset */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    overscroll-behavior-y: none;
+    overscroll-behavior-x: none;
+/* Both overscrolls get rid of the bad behavor of over over scrolling */
 }
 
 /*Main font used is bebas neue, sans-serif*/
 /* ALLWAYS use something like rem not px, px is not responsive */
 :root {
     --red: rgba(177, 39, 21, 0.719);
+    --black: black;
+    --beige: beige;
+    --hero-overlay: rgba(150, 0, 0, 0.35);
+    --nav-overlay-strong: rgb(15 23 42 / 0.95);
+    --nav-overlay-medium: rgb(15 23 42 / 0.6);
+    --nav-overlay-clear: rgb(15 23 42 / 0);
+    --nav-link-hover: lightgreen;
+    --nav-link-focus: orange;
+    --card-shadow: rgba(0, 0, 0, 0.35);
+    --card-hover-shadow: rgba(0, 0, 0, 0.45);
+    --heading-color: #FFF3D6;
+    --price-color: #F2C14E;
+    --description-color: #F5F0E6;
+    --button-background: #1F5A45;
+    --button-hover-background: darkblue;
+    --button-hover-color: aliceblue;
 }
 
+
 body {
-    background: black;
+    background: var(--black);
 }
 
 img {
@@ -29,10 +54,10 @@ img {
     gap: 0.5rem;
     padding: 3rem 1.5rem;
     text-align: center;
-    color: beige;
-    background-color: black;
+    color: var(--beige);
+    background-color: var(--black);
     background-image:
-        linear-gradient(rgba(150, 0, 0, 0.35)),
+        linear-gradient(var(--hero-overlay)),
         url('../img/header.jpg');
     background-size: cover;
     background-position: center;
@@ -52,6 +77,10 @@ img {
     left: 0;
     width: 100%;
     z-index: 10;
+    background:linear-gradient(
+                to bottom,
+                var(--nav-overlay-strong) 0%, var(--nav-overlay-medium) 50%, var(--nav-overlay-clear) 100%
+            );
 }
 
 .navLinks {
@@ -65,19 +94,19 @@ img {
 .navSection a {
     z-index: 10;
     display: flex;
-    color: beige;
+    color: var(--beige);
     padding: 1rem 1.5rem;
     text-decoration: none;
     font-size: 1.5rem;
 }
 
 .navSection a:hover {
-    color: lightgreen;
+    color: var(--nav-link-hover);
 }
 
 /*pressing tab on the keyboard will also make it orange to select things*/
 .navSection a:focus {
-    color: orange;
+    color: var(--nav-link-focus);
 }
 
 .logo {
@@ -93,14 +122,14 @@ img {
 }
 
 div {
-    color: beige;
+    color: var(--beige);
 }
 
 p {
     font-family: "nunito", cursive;
     font-weight: 400;
     font-style: normal;
-    color: beige;
+    color: var(--beige);
 }
 
 .card-grid {
@@ -116,17 +145,17 @@ p {
     display: flex;
     flex-direction: column;
     overflow: hidden;
-    background: linear-gradient(rgba(150, 0, 0, 0.35)),
+    background: linear-gradient(var(--hero-overlay)),
         url('../img/header.jpg');;
     border-radius: 14px;
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 10px 24px var(--card-shadow);
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .card:hover {
     z-index: 1;
     transform: translateY(-6px);
-    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 16px 32px var(--card-hover-shadow);
 }
 
 .card img {
@@ -145,17 +174,17 @@ p {
 
 .card h3 {
     font-size: 2rem;
-    color: rgb(8, 0, 255);
+    color: var(--heading-color);
 }
 
 .price {
     font-weight: bold;
     font-size: 1.25rem;
-    color: maroon;
+    color: var(--price-color);
 }
 
 .description {
-    color: rgb(66, 193, 7);
+    color: var(--description-color);
 }
 
 .button {
@@ -164,16 +193,16 @@ p {
     margin-top: auto;
     padding: 0.65rem 1.5rem;
     border-radius: 999px;
-    background-color: gold;
-    color: darkblue;
+    background-color: var(--button-background);
+    color: var(--heading-color);
     font-weight: bold;
     text-decoration: none;
     transition: background-color 0.8s;
 }
 
 .button:hover {
-    background-color: darkblue;
-    color: aliceblue;
+    background-color: var(--button-hover-background);
+    color: var(--button-hover-color);
 }
 
 /* Media(max-width:x) is when a device is below that width it then overlays the css after the css before */
