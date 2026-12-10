@@ -10,6 +10,8 @@ Name: Kaleb Cantwell
     box-sizing: border-box;
     overscroll-behavior-y: none;
     overscroll-behavior-x: none;
+    scroll-behavior: smooth;
+
 /* Both overscrolls get rid of the bad behavor of over over scrolling */
 }
 
@@ -99,6 +101,7 @@ img {
     text-decoration: none;
     font-size: 1.5rem;
 }
+
 
 .navSection a:hover {
     color: var(--nav-link-hover);
@@ -223,4 +226,61 @@ p {
     .logo {
         padding: 0.5rem;
     }
+}
+
+.site-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 1.5rem;
+    text-align: center;
+    background: linear-gradient(
+        to top,
+        var(--nav-overlay-strong) 0%,
+        var(--nav-overlay-medium) 50%,
+        var(--nav-overlay-clear) 100%
+    );
+}
+
+.footer-columns {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    width: 100%;
+}
+
+.footer-columns img {
+    width: 4rem;
+    margin: 0 auto;
+}
+
+.footer-links {
+    background-color: var(--red);
+    text-align: center;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links a {
+    color: var(--beige);
+}
+
+.copyright {
+    margin-top: 1rem;
+    text-align: center;
+    color: var(--beige);
+}
+
+.Boces{
+    color: var(--beige);
+}
+
+.logo{
+      height: auto;     
 }

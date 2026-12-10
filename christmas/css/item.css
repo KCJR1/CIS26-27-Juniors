@@ -67,6 +67,46 @@ Flexbox + grid - Footer
 .footer-links
 .copyright
 ----------------------------------------------------------*/
+.site-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.footer-columns {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    width: 100%;
+}
+
+.footer-columns img {
+    width: 4rem;
+    margin: 0 auto;
+}
+
+.footer-links {
+    text-align: center;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links a {
+    text-decoration: none;
+}
+
+.copyright {
+    margin-top: 1rem;
+    text-align: center;
+}
 
 /*---------------------------------------------------------
 media queries - phones, tablets, and desktops
