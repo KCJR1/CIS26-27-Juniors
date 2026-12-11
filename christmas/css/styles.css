@@ -240,6 +240,12 @@ p {
     color: var(--button-hover-color);
 }
 
+.item-detail .back-link {
+    margin-top: 0;
+    padding: 0.35rem 1.25rem;
+    line-height: 1.2;
+}
+
 /* Media(max-width:x) is when a device is below that width it then overlays the css after the css before */
 /*This can make the nav go all the way down too 209rem width which is cool*/
 /* It works on my phone, tablet, ect */
